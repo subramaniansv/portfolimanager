@@ -1,0 +1,5 @@
+{
+  "name": "Portfolio Pilot",
+  "description": "A personal investment stock portfolio tracker to manage, view, and analyze your stock holdings. Add, edit, and delete stocks, and get a real-time summary of your portfolio's performance.",
+  "requestFramePermissions": []
+}
